@@ -1,4 +1,4 @@
-Hi, I'm José Revelo 👋
+Hi, I'm José 👋
 ## 🧱 El Muro Cibernético — my newsletter
 
 > **A newsletter for IT professionals, engineers and cybersecurity enthusiasts.**
