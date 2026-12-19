@@ -1,5 +1,8 @@
-<p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1j3iaWtKN6z4bYApxbataPqq0S5mLnP18"
-       width="100%"
-       alt="Chill developer pixel art">
-</p>
+Hi, I'm José Revelo 👋
+## 🧱 El Muro Cibernético — my newsletter
+
+> **A newsletter for IT professionals, engineers and cybersecurity enthusiasts.**
+
+<div align="center">
+
+### 👉 [Subscribe for free to El Muro Cibernético](https://www.linkedin.com/newsletters/el-muro-cibern%C3%A9tico-7325603358797455380/) 👈
